@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-ssr/
+*.log
+.env
+.env.*
+.DS_Store
+HANDOFF.md
+skills/
+start-server.*
